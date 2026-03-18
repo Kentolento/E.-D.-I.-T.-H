@@ -1,5 +1,5 @@
 {
-  "name": "Knight Bot MINI",
+  "name": "E. D. I. T. H",
   "description": "WhatsApp MD bot (Baileys)",
   "repository": "",
   "keywords": ["whatsapp", "baileys", "bot", "node"],
@@ -10,7 +10,7 @@
   ],
   "env": {
     "SESSION_ID": {
-      "description": "KnightBot session string (e.g. KnightBot!<base64_compressed_data>)",
+      "description": "E.D.I.T.H session string (e.g. E.D.I.T.H!<base64_compressed_data>)",
       "required": false,
       "value": ""
     }
